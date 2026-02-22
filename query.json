@@ -1,0 +1,1 @@
+{"query": "query { repository(owner: \"octocat\", name: \"Hello-World\") { object(expression: \"master:\") { ... on Tree { entries { name type oid mode } } } } }"}
