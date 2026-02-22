@@ -29,7 +29,7 @@ description: "Task list template for feature implementation"
 
 - [ ] T001 Initialize TypeScript project with strict mode in `tsconfig.json`
 - [ ] T002 [P] Install primary dependencies (`isomorphic-git`, `fflate`, `idb`) in `package.json`
-- [ ] T003 [P] Configure `vitest` and linting in `package.json` and `vite.config.ts`
+- [ ] T003 [P] Configure `vitest` (including @vitest/ui and benchmark utilities for memory profiling), linting, and `eslint-plugin-tsdoc`
 - [ ] T004 Create foundational directory structure (`src/adapters/`, `src/core/`, `src/models/`, `src/utils/`, `tests/`)
 
 ---
@@ -66,6 +66,7 @@ description: "Task list template for feature implementation"
 - [ ] T012 [P] [US1] Implement `MockAdapter` adhering to `StorageAdapter` in `src/adapters/MockAdapter.ts`
 - [ ] T013 [US1] Implement `connect()` and `getCapabilities()` in `src/core/ProstoreJS.ts`
 - [ ] T014 [US1] Add configuration initialization logic in `src/core/ProstoreJS.ts`
+- [ ] T014b [US1] Implement `createProject()` in `src/core/ProstoreJS.ts` and `src/adapters/MockAdapter.ts`
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -175,12 +176,22 @@ description: "Task list template for feature implementation"
 
 ---
 
+## Phase 8.5: Environment Compatibility Adapters (NFR-005)
+
+**Goal**: Fulfill the architecture plan by supporting native filesystem and pure-browser in-memory git operations.
+
+- [ ] T038a [P] Implement `IsomorphicGitAdapter` utilizing `isomorphic-git` and `idb` in `src/adapters/IsomorphicGitAdapter.ts`
+- [ ] T038b [P] Implement `LocalGitCliAdapter` mapping to local FS in `src/adapters/LocalGitCliAdapter.ts`
+- [ ] T038c [P] Unit and Integration tests for local/browser-native adapters
+
+---
+
 ## Phase 9: Polish & Cross-Cutting Concerns
 
 **Purpose**: Improvements that affect multiple user stories
 
 - [ ] T039 [P] Update `README.md` with usage instructions derived from `quickstart.md`
-- [ ] T040 Refactor to ensure zero memory leakage during streaming-based project loading (NFR-001)
+- [ ] T040 Run memory profiling benchmarks via Vitest to ensure zero memory leakage during streaming-based project loading (NFR-001)
 - [ ] T041 Run strict TS checks and `vitest` suites locally
 
 ---

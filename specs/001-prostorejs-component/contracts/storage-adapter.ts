@@ -11,6 +11,12 @@ export interface StorageAdapter {
   connect(): Promise<void>;
 
   /**
+   * Creates a new project (empty repository or container) if the backend supports it.
+   * @param name - The name or identifier of the new project.
+   */
+  createProject(name: string): Promise<void>;
+
+  /**
    * Returns supported operations for this specific adapter backend.
    */
   getCapabilities(): AdapterCapabilities;
