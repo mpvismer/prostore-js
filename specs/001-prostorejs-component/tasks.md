@@ -27,10 +27,10 @@ description: "Task list template for feature implementation"
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Initialize TypeScript project with strict mode in `tsconfig.json`
-- [ ] T002 [P] Install primary dependencies (`isomorphic-git`, `fflate`, `idb`) in `package.json`
-- [ ] T003 [P] Configure `vitest` (including @vitest/ui and benchmark utilities for memory profiling), linting, and `eslint-plugin-tsdoc`
-- [ ] T004 Create foundational directory structure (`src/adapters/`, `src/core/`, `src/models/`, `src/utils/`, `tests/`)
+- [X] T001 Initialize TypeScript project with strict mode in `tsconfig.json`
+- [X] T002 [P] Install primary dependencies (`isomorphic-git`, `fflate`, `idb`) in `package.json`
+- [X] T003 [P] Configure `vitest` (including @vitest/ui and benchmark utilities for memory profiling), linting, and `eslint-plugin-tsdoc`
+- [X] T004 Create foundational directory structure (`src/adapters/`, `src/core/`, `src/models/`, `src/utils/`, `tests/`)
 
 ---
 
@@ -40,11 +40,11 @@ description: "Task list template for feature implementation"
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T005 [P] Implement `StorageAdapter` contract and interfaces in `src/core/StorageAdapter.ts`
-- [ ] T006 [P] Create `Project` interface/model in `src/models/Project.ts`
-- [ ] T007 [P] Create `FileNode` interface/model in `src/models/FileNode.ts`
-- [ ] T008 Scaffold main `ProstoreJS` core class in `src/core/ProstoreJS.ts`
-- [ ] T009 Export core types and entry points in `src/index.ts`
+- [X] T005 [P] Implement `StorageAdapter` contract and interfaces in `src/core/StorageAdapter.ts`
+- [X] T006 [P] Create `Project` interface/model in `src/models/Project.ts`
+- [X] T007 [P] Create `FileNode` interface/model in `src/models/FileNode.ts`
+- [X] T008 Scaffold main `ProstoreJS` core class in `src/core/ProstoreJS.ts`
+- [X] T009 Export core types and entry points in `src/index.ts`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -58,15 +58,12 @@ description: "Task list template for feature implementation"
 
 ### Tests for User Story 1 ⚠️
 
-- [ ] T010 [P] [US1] Unit test for ProstoreJS initialization in `tests/core/ProstoreJS.test.ts`
-- [ ] T011 [P] [US1] Contract test for MockAdapter in `tests/adapters/MockAdapter.test.ts`
-
-### Implementation for User Story 1
-
-- [ ] T012 [P] [US1] Implement `MockAdapter` adhering to `StorageAdapter` in `src/adapters/MockAdapter.ts`
-- [ ] T013 [US1] Implement `connect()` and `getCapabilities()` in `src/core/ProstoreJS.ts`
-- [ ] T014 [US1] Add configuration initialization logic in `src/core/ProstoreJS.ts`
-- [ ] T014b [US1] Implement `createProject()` in `src/core/ProstoreJS.ts` and `src/adapters/MockAdapter.ts`
+- [X] T010 [P] [US1] Unit test for ProstoreJS initialization in `tests/core/ProstoreJS.test.ts`
+- [X] T011 [P] [US1] Contract test for MockAdapter in `tests/adapters/MockAdapter.test.ts`
+- [X] T012 [P] [US1] Implement `MockAdapter` adhering to `StorageAdapter` in `src/adapters/MockAdapter.ts`
+- [X] T013 [US1] Implement `connect()` and `getCapabilities()` in `src/core/ProstoreJS.ts`
+- [X] T014 [US1] Add configuration initialization logic in `src/core/ProstoreJS.ts`
+- [X] T014b [US1] Implement `createProject()` in `src/core/ProstoreJS.ts` and `src/adapters/MockAdapter.ts`
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -80,14 +77,11 @@ description: "Task list template for feature implementation"
 
 ### Tests for User Story 2 ⚠️
 
-- [ ] T015 [P] [US2] Integration test for tree loading and blob reading in `tests/integration/read.test.ts`
-- [ ] T016 [P] [US2] Unit test for GitServerApiAdapter tree reading in `tests/adapters/GitServerApiAdapter.test.ts`
-
-### Implementation for User Story 2
-
-- [ ] T017 [P] [US2] Implement `readTree` and `readBlob` in `src/adapters/GitServerApiAdapter.ts`
-- [ ] T018 [US2] Implement `openProject()` and lazy loading tree logic in `src/core/ProstoreJS.ts`
-- [ ] T019 [US2] Implement `getFileContent()` lazy load wrapper in `src/models/FileNode.ts`
+- [X] T015 [P] [US2] Integration test for tree loading and blob reading in `tests/integration/read.test.ts`
+- [X] T016 [P] [US2] Unit test for GitServerApiAdapter tree reading in `tests/adapters/GitServerApiAdapter.test.ts`
+- [X] T017 [P] [US2] Implement `readTree` and `readBlob` in `src/adapters/GitServerApiAdapter.ts`
+- [X] T018 [US2] Implement `openProject()` and lazy loading tree logic in `src/core/ProstoreJS.ts`
+- [X] T019 [US2] Implement `getFileContent()` lazy load wrapper in `src/models/FileNode.ts`
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -101,15 +95,12 @@ description: "Task list template for feature implementation"
 
 ### Tests for User Story 3 ⚠️
 
-- [ ] T020 [P] [US3] Integration test for editing and committing in `tests/integration/edit-commit.test.ts`
-
-### Implementation for User Story 3
-
-- [ ] T021 [P] [US3] Create `WorkingSession` interface/model in `src/models/WorkingSession.ts`
-- [ ] T022 [US3] Implement `createBranch` and GraphQL `createCommitOnBranch` in `src/adapters/GitServerApiAdapter.ts`
-- [ ] T023 [US3] Implement `beginSession()` and auto-branch creation in `src/core/ProstoreJS.ts`
-- [ ] T024 [US3] Implement file tracking (`saveFile`, `deleteFile`) in `src/models/WorkingSession.ts`
-- [ ] T025 [US3] Implement `commit()` and `endSession()` logic in `src/core/ProstoreJS.ts`
+- [X] T020 [P] [US3] Integration test for editing and committing in `tests/integration/edit-commit.test.ts`
+- [X] T021 [P] [US3] Create `WorkingSession` interface/model in `src/models/WorkingSession.ts`
+- [X] T022 [US3] Implement `createBranch` and GraphQL `createCommitOnBranch` in `src/adapters/GitServerApiAdapter.ts`
+- [X] T023 [US3] Implement `beginSession()` and auto-branch creation in `src/core/ProstoreJS.ts`
+- [X] T024 [US3] Implement file tracking (`saveFile`, `deleteFile`) in `src/models/WorkingSession.ts`
+- [X] T025 [US3] Implement `commit()` and `endSession()` logic in `src/core/ProstoreJS.ts`
 
 **Checkpoint**: Core versioning and editing flows should now be fully functional
 
@@ -123,14 +114,11 @@ description: "Task list template for feature implementation"
 
 ### Tests for User Story 4 ⚠️
 
-- [ ] T026 [P] [US4] Integration test for session crash recovery and locks in `tests/integration/recovery.test.ts`
-
-### Implementation for User Story 4
-
-- [ ] T027 [P] [US4] Implement Web Locks concurrency coordinator in `src/utils/locks.ts`
-- [ ] T028 [P] [US4] Implement `IndexedDBCache` for uncommitted changes via `idb` in `src/adapters/IndexedDBCache.ts`
-- [ ] T029 [US4] Integrate local caching upon `saveFile`/`deleteFile` in `src/models/WorkingSession.ts`
-- [ ] T030 [US4] Implement `getRecoverableSessions()` and `resumeSession()` in `src/core/ProstoreJS.ts`
+- [X] T026 [P] [US4] Integration test for session crash recovery and locks in `tests/integration/recovery.test.ts`
+- [X] T027 [P] [US4] Implement Web Locks concurrency coordinator in `src/utils/locks.ts`
+- [X] T028 [P] [US4] Implement `IndexedDBCache` for uncommitted changes via `idb` in `src/adapters/IndexedDBCache.ts`
+- [X] T029 [US4] Integrate local caching upon `saveFile`/`deleteFile` in `src/models/WorkingSession.ts`
+- [X] T030 [US4] Implement `getRecoverableSessions()` and `resumeSession()` in `src/core/ProstoreJS.ts`
 
 **Checkpoint**: Data loss prevention mechanisms are functional
 
@@ -144,14 +132,11 @@ description: "Task list template for feature implementation"
 
 ### Tests for User Story 5 ⚠️
 
-- [ ] T031 [P] [US5] Integration test for ZIP export and import in `tests/integration/zip.test.ts`
-
-### Implementation for User Story 5
-
-- [ ] T032 [P] [US5] Implement ZIP archive generation with `fflate` in `src/utils/zip.ts`
-- [ ] T033 [P] [US5] Implement ZIP archive extraction/parsing with `fflate` in `src/utils/zip.ts`
-- [ ] T034 [US5] Implement `exportZip()` to generate snapshot in `src/models/WorkingSession.ts`
-- [ ] T035 [US5] Implement `importZip()` to replace session state in `src/models/WorkingSession.ts`
+- [X] T031 [P] [US5] Integration test for ZIP export and import in `tests/integration/zip.test.ts`
+- [X] T032 [P] [US5] Implement ZIP archive generation with `fflate` in `src/utils/zip.ts`
+- [X] T033 [P] [US5] Implement ZIP archive extraction/parsing with `fflate` in `src/utils/zip.ts`
+- [X] T034 [US5] Implement `exportZip()` to generate snapshot in `src/models/WorkingSession.ts`
+- [X] T035 [US5] Implement `importZip()` to replace session state in `src/models/WorkingSession.ts`
 
 **Checkpoint**: File-based backup and conflict escape hatches are operational
 
@@ -165,12 +150,9 @@ description: "Task list template for feature implementation"
 
 ### Tests for User Story 6 ⚠️
 
-- [ ] T036 [P] [US6] Unit test for merge requests and capabilities in `tests/adapters/GitServerApiAdapter.test.ts`
-
-### Implementation for User Story 6
-
-- [ ] T037 [US6] Implement `merge()` capability logic in `src/adapters/GitServerApiAdapter.ts`
-- [ ] T038 [US6] Implement `createMergeRequest()` and `squashMerge()` public APIs in `src/core/ProstoreJS.ts`
+- [X] T036 [P] [US6] Unit test for merge requests and capabilities in `tests/adapters/GitServerApiAdapter.test.ts`
+- [X] T037 [US6] Implement `merge()` capability logic in `src/adapters/GitServerApiAdapter.ts`
+- [X] T038 [US6] Implement `createMergeRequest()` and `squashMerge()` public APIs in `src/core/ProstoreJS.ts`
 
 **Checkpoint**: All user stories should now be independently functional
 
@@ -180,9 +162,9 @@ description: "Task list template for feature implementation"
 
 **Goal**: Fulfill the architecture plan by supporting native filesystem and pure-browser in-memory git operations.
 
-- [ ] T038a [P] Implement `IsomorphicGitAdapter` utilizing `isomorphic-git` and `idb` in `src/adapters/IsomorphicGitAdapter.ts`
-- [ ] T038b [P] Implement `LocalGitCliAdapter` mapping to local FS in `src/adapters/LocalGitCliAdapter.ts`
-- [ ] T038c [P] Unit and Integration tests for local/browser-native adapters
+- [X] T038a [P] Implement `IsomorphicGitAdapter` utilizing `isomorphic-git` and `idb` in `src/adapters/IsomorphicGitAdapter.ts`
+- [X] T038b [P] Implement `LocalGitCliAdapter` mapping to local FS in `src/adapters/LocalGitCliAdapter.ts`
+- [X] T038c [P] Unit and Integration tests for local/browser-native adapters
 
 ---
 
@@ -190,9 +172,9 @@ description: "Task list template for feature implementation"
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T039 [P] Update `README.md` with usage instructions derived from `quickstart.md`
-- [ ] T040 Run memory profiling benchmarks via Vitest to ensure zero memory leakage during streaming-based project loading (NFR-001)
-- [ ] T041 Run strict TS checks and `vitest` suites locally
+- [X] T039 [P] Update `README.md` with usage instructions derived from `quickstart.md`
+- [X] T040 Run memory profiling benchmarks via Vitest to ensure zero memory leakage during streaming-based project loading (NFR-001)
+- [X] T041 Run strict TS checks and `vitest` suites locally
 
 ---
 
