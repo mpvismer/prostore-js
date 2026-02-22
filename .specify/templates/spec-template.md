@@ -97,9 +97,10 @@
 
 ### Non-Functional Requirements
 
-- **NFR-001 (Performance)**: [e.g., Response time MUST be < 200ms for p95]
-- **NFR-002 (Reusability)**: [e.g., Component MUST be usable as a standalone library with minimal dependencies]
-- **NFR-003 (Maintainability)**: [e.g., Code MUST follow established linting and documentation standards]
+- **NFR-001 (Performance)**: Memory profiling MUST show zero leakage; loading projects MUST be streaming-based.
+- **NFR-002 (Research)**: Tech stack MUST be established and high-performance, validated by empirical research using discovery tools (grep, glob, search) in Phase 0.
+- **NFR-003 (Strict Typing)**: Code MUST pass strict TS checks with zero 'any' types.
+- **NFR-004 (Portability)**: Core logic MUST prioritize portability and high-quality established utilities (e.g. isomorphic-git) over internal rewrites.
 
 ### Key Entities *(include if feature involves data)*
 

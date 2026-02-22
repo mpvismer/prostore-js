@@ -1,59 +1,56 @@
 <!--
 Sync Impact Report:
-- Version change: 0.0.0 → 1.0.0
+- Version change: 1.2.0 → 2.0.0
 - List of modified principles:
-  - [PRINCIPLE_1_NAME] → I. Code Quality
-  - [PRINCIPLE_2_NAME] → II. Maintainability
-  - [PRINCIPLE_3_NAME] → III. Modularity and Reuse
-  - [PRINCIPLE_4_NAME] → IV. Testing Standards
-  - [PRINCIPLE_5_NAME] → V. Performance
-  - [PRINCIPLE_6_NAME] → VI. Component Reusability (Added)
-- Added sections:
-  - Section 2: Implementation Guidelines
-  - Section 3: Review & Compliance
+  - II. Dependency-Free Core → II. Standard-Compliant & Portable Core (Redefined)
+- Added sections: None
 - Removed sections: None
 - Templates requiring updates:
   - ✅ .specify/templates/plan-template.md
   - ✅ .specify/templates/spec-template.md
-  - ✅ .specify/templates/tasks-template.md
 - Follow-up TODOs: None
 -->
 
-# ProStore JS Constitution
+# ProstoreJS Constitution
 
 ## Core Principles
 
-### I. Code Quality
-All code MUST adhere to strict linting rules and the project's style guide. High readability is mandatory. Logic MUST be clear and self-documenting where possible. We prioritize correctness and clarity over cleverness.
+### I. Strict TypeScript Mastery
+Strict mode is non-negotiable. The use of `any` is a violation of project standards; use `unknown` or specific generics. All exported interfaces, types, and classes MUST be documented with TSDoc. Type safety is the foundation of our component’s reliability. High readability is mandatory. Logic MUST be clear and self-documenting where possible. We prioritize correctness and clarity over cleverness.
 
-### II. Maintainability
-Code MUST be easy to modify, extend, and debug. Every significant feature MUST include clear documentation explaining its architecture and usage. We avoid "magic" and hidden side effects that make the system hard to reason about.
+### II. Standard-Compliant & Portable Core
+The core logic MUST prioritize portability and standard-compliance. We avoid "magic" and hidden side effects that make the system hard to reason about. While native platform APIs (File System API, Streams, fetch) are preferred for maximum reach, high-quality third-party libraries and utilities SHOULD be used where they are a good fit and serve the project’s purpose better than custom implementations (e.g., `isomorphic-git` for robust Git operations). Selection MUST favor established, high-performance, and well-maintained packages.
 
-### III. Modularity and Reuse
-Features MUST be implemented as decoupled, independent modules. Tight coupling is prohibited unless explicitly justified. Interfaces MUST be stable and well-defined to allow for easy substitution or extension.
+### III. Immutable Adapter Abstraction
+All storage backends (Git, GDrive, IPFS, etc.) MUST be implemented through the Adapter pattern. The core logic interacts only with a strictly defined storage interface. This interface is the single source of truth; storage-specific leaks into the core are forbidden.
 
-### IV. Testing Standards
-Unit and integration tests ARE MANDATORY for all new code. Regression tests MUST be added for all bug fixes. Test coverage SHOULD aim for 100% of critical paths. Tests must be fast, reliable, and isolated.
+### IV. High-Performance Memory Discipline
+Performance is a core feature. Implementation MUST favor streaming and asynchronous data handling. Loading entire project trees into memory is prohibited for large-scale operations. Memory usage MUST be profiled and optimized for high-concurrency environments.
 
-### V. Performance
-Efficient algorithms and data structures MUST be used. Performance bottlenecks MUST be identified and optimized during design. Latency and resource consumption are core metrics that MUST be considered in every technical decision.
+### V. Red-Green-Refactor Rigor
+Tests are the implementation contract. Unit tests MUST cover 100% of core logic paths. Integration tests MUST verify adapter integrity. The Red-Green-Refactor cycle is the mandatory workflow for all features and bug fixes.
 
-### VI. Component Reusability
-Components MUST be designed with the intention of being reused in other projects. This requires minimal dependencies, clear public APIs, and standardized configuration. We build for the ecosystem, not just the immediate task.
+### VI. Component-First Architecture
+ProstoreJS is built for the Vite/TS ecosystem. Public APIs MUST be stable, modular, and intuitive. Consumers MUST NOT be required to understand underlying storage mechanics. Reusability is achieved through strict interface segregation and modular design.
 
-## Implementation Guidelines
-
-Technical decisions MUST be guided by the "Long-Term Value" rule: if an implementation choice makes future changes significantly harder, it MUST be rejected in favor of a more maintainable approach, even if the latter takes more time initially.
-
-## Review & Compliance
-
-All Pull Requests MUST be reviewed for compliance with these principles. Reviewers ARE REQUIRED to reject changes that introduce significant technical debt or violate core principles without a documented and approved justification.
+### VII. Empirical Research & Architecture
+Discovery tools (search, grep, glob, web-fetch) MUST be used before any architectural or implementation choice is finalized. Investigation into API interfaces, existing code patterns, and benchmarked tech stacks is mandatory. All decisions MUST be grounded in empirical evidence and established patterns.
 
 ## Governance
 
-- **Technical Decisions**: Every significant technical decision MUST be evaluated against these principles. If a decision violates a principle, it MUST be documented in the Complexity Tracking section of the implementation plan with a strong justification.
-- **Implementation Choices**: Developers SHOULD prioritize long-term maintainability and reusability over short-term speed.
-- **Compliance Review**: All PRs/reviews must verify compliance; Complexity must be justified.
-- **Amendments**: The constitution is a living document. Amendments can be proposed via Pull Request and require approval from the project maintainers. Versioning follows Semantic Versioning (SemVer).
+### Technical Decision Rules
+- **Empirical Discovery**: Every implementation plan MUST include a "Research" phase (Phase 0) that documents the specific findings (API references, pattern matches, stack evaluations) identified during the discovery process.
+- **Stack Stability**: Only reliable, established, and high-performance tech stacks shall be utilized. Any deviation toward experimental or niche technologies MUST be justified by measurable performance or architectural necessity.
+- **Library Selection**: Every implementation plan MUST justify the choice of 3rd party libraries based on "fit for purpose", maintenance status, and performance. Standardized, high-quality utilities are preferred over internal re-implementations of complex specifications.
+- **Interface Finalization**: The storage adapter interface MUST be finalized and approved before any specific backend implementation (e.g., Git, IPFS) begins.
+- **Memory Profiling**: Memory profiling is MANDATORY for any Pull Request affecting the project loading, saving, or versioning pipeline.
 
-**Version**: 1.0.0 | **Ratified**: 2026-02-22 | **Last Amended**: 2026-02-22
+### Compliance & Review
+- **PR Gating**: Pull Requests that violate strict typing, missing documentation, or fail to justify dependency choices MUST be rejected.
+- **Research Verification**: PRs lacking evidence of empirical research or violating stack stability mandates MUST be rejected.
+- **Complexity Tracking**: Any intentional deviation from these principles MUST be documented in the Complexity Tracking section of the implementation plan and approved by maintainers.
+
+### Amendments
+The constitution is a living document. Amendments follow Semantic Versioning (SemVer) and require approval from the project maintainers.
+
+**Version**: 2.0.0 | **Ratified**: 2026-02-22 | **Last Amended**: 2026-02-22

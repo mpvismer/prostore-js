@@ -33,12 +33,13 @@
 
 | Principle | Check | Status |
 |-----------|-------|--------|
-| I. Code Quality | Does the approach follow project style and linting? | [ ] |
-| II. Maintainability | Is the design easy to extend and debug? | [ ] |
-| III. Modularity & Reuse | Are components decoupled and independent? | [ ] |
-| IV. Testing Standards | Are unit and integration tests planned for all paths? | [ ] |
-| V. Performance | Are algorithms and data structures optimized? | [ ] |
-| VI. Component Reusability | Is the component designed for use in other projects? | [ ] |
+| I. Strict TS Mastery | Mandatory strict mode; zero 'any' usage; TSDoc present? | [ ] |
+| II. Portable & Pragmatic Core | Dependencies justified by fit/purpose; native APIs preferred where viable? | [ ] |
+| III. Immutable Adapters | Storage uses adapter pattern; core interface stable? | [ ] |
+| IV. Memory Discipline | Streaming/async used; memory profiling planned? | [ ] |
+| V. Red-Green-Refactor | Unit & integration tests cover 100% of critical paths? | [ ] |
+| VI. Component Architecture | Vite-compatible; stable APIs; no implementation leak? | [ ] |
+| VII. Empirical Research | Evidence of API/pattern search and tech stack evaluation? | [ ] |
 
 ## Project Structure
 
@@ -78,16 +79,16 @@ tests/
 # [REMOVE IF UNUSED] Option 2: Web application (when "frontend" + "backend" detected)
 backend/
 ├── src/
-│   ├── models/
-│   ├── services/
-│   └── api/
+├── models/
+├── services/
+└── api/
 └── tests/
 
 frontend/
 ├── src/
-│   ├── components/
-│   ├── pages/
-│   └── services/
+├── components/
+├── pages/
+└── services/
 └── tests/
 
 # [REMOVE IF UNUSED] Option 3: Mobile + API (when "iOS/Android" detected)
